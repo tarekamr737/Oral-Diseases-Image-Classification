@@ -194,4 +194,4 @@ Secrets: none required
 
 The root `requirements.txt` supports the full training and notebook workflow. The app-level `app/requirements.txt` is intentionally smaller so Streamlit Community Cloud installs only the packages needed for inference.
 
-Deployment link: pending.
+Deployment link: https://oral-diseases-image-classification.streamlit.app/

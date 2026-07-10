@@ -749,11 +749,15 @@ Streamlit Community Cloud
 - [x] Make sure model path is correct.
 - [x] Make sure app runs locally.
 - [x] Push all files to GitHub.
-- [ ] Deploy app.
-- [ ] Add deployed app link to `README.md`.
-- [ ] Test deployed app online.
+- [x] Deploy app.
+- [x] Add deployed app link to `README.md`.
+- [x] Test deployed app online.
 
-The project has been pushed to GitHub at `tarekamr737/Oral-Diseases-Image-Classification`. The Streamlit entrypoint is `app/streamlit_app.py`; Community Cloud should use the app-level dependency file at `app/requirements.txt` for a lighter deployment environment.
+The project has been pushed to GitHub at `tarekamr737/Oral-Diseases-Image-Classification`. The Streamlit entrypoint is `app/streamlit_app.py`; Community Cloud uses the app-level dependency file at `app/requirements.txt` for a lighter deployment environment.
+
+Deployed app: https://oral-diseases-image-classification.streamlit.app/
+
+Online availability was verified with HTTP 200 on 2026-07-11.
 
 ---
 
@@ -775,7 +779,7 @@ The README should include:
 - [x] Evaluation metrics.
 - [x] Results table.
 - [ ] Streamlit app screenshots.
-- [ ] Deployment link.
+- [x] Deployment link.
 - [x] How to run locally.
 - [x] Medical disclaimer.
 
@@ -826,7 +830,7 @@ The final submission should include:
 - [x] `README.md`.
 - [x] `TASKS.md`.
 - [x] Final report.
-- [ ] Deployment link.
+- [x] Deployment link.
 - [ ] Screenshots or demo GIF of the app.
 
 ---
@@ -849,7 +853,7 @@ The project is complete when:
 - [x] The app can classify uploaded dental/oral images.
 - [x] The app includes a medical disclaimer.
 - [x] The project is documented in README and final report.
-- [ ] The app is deployed and accessible online.
+- [x] The app is deployed and accessible online.
 
 ---
 
