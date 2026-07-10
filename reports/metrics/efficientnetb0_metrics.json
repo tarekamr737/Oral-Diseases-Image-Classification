@@ -1,0 +1,147 @@
+{
+  "model": "EfficientNetB0",
+  "class_names": [
+    "Caries",
+    "Calculus",
+    "Gingivitis",
+    "Tooth Discoloration",
+    "Ulcers",
+    "Hypodontia"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "head_epochs_trained": 5,
+  "fine_tune_epochs_trained": 2,
+  "fine_tune_layers": 20,
+  "head_learning_rate": 0.001,
+  "fine_learning_rate": 1e-05,
+  "class_weight_power": 0.5,
+  "class_weights": {
+    "0": 1.7532640523015157,
+    "1": 1.1410595887761534,
+    "2": 0.6874879575053197,
+    "3": 1.8381479480139455,
+    "4": 1.550774632493166,
+    "5": 0.6935274992073946
+  },
+  "augmentation": "light",
+  "head_best_validation_macro_f1": 0.7155498186420085,
+  "fine_best_validation_macro_f1": 0.7415820845938822,
+  "selected_stage": "fine_tuned",
+  "training_time_seconds": 217.28842600000007,
+  "test_loss": 0.518078625202179,
+  "test_accuracy": 0.83427494764328,
+  "weighted_precision": 0.8374180876139976,
+  "weighted_recall": 0.8342749529190208,
+  "weighted_f1_score": 0.8346139912967108,
+  "macro_precision": 0.7705638644695955,
+  "macro_recall": 0.7550789295221123,
+  "macro_f1_score": 0.7605715417150954,
+  "inference_time_seconds": 6.520656100000451,
+  "average_inference_time_ms": 12.279954990584653,
+  "model_size_mb": 26.604,
+  "classification_report": {
+    "Caries": {
+      "precision": 0.53125,
+      "recall": 0.5666666666666667,
+      "f1-score": 0.5483870967741935,
+      "support": 30.0
+    },
+    "Calculus": {
+      "precision": 0.7432432432432432,
+      "recall": 0.8088235294117647,
+      "f1-score": 0.7746478873239436,
+      "support": 68.0
+    },
+    "Gingivitis": {
+      "precision": 0.8316326530612245,
+      "recall": 0.8763440860215054,
+      "f1-score": 0.8534031413612565,
+      "support": 186.0
+    },
+    "Tooth Discoloration": {
+      "precision": 0.7142857142857143,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.625,
+      "support": 27.0
+    },
+    "Ulcers": {
+      "precision": 0.8611111111111112,
+      "recall": 0.8378378378378378,
+      "f1-score": 0.8493150684931506,
+      "support": 37.0
+    },
+    "Hypodontia": {
+      "precision": 0.9418604651162791,
+      "recall": 0.8852459016393442,
+      "f1-score": 0.9126760563380282,
+      "support": 183.0
+    },
+    "accuracy": 0.8342749529190208,
+    "macro avg": {
+      "precision": 0.7705638644695955,
+      "recall": 0.7550789295221123,
+      "f1-score": 0.7605715417150954,
+      "support": 531.0
+    },
+    "weighted avg": {
+      "precision": 0.8374180876139976,
+      "recall": 0.8342749529190208,
+      "f1-score": 0.8346139912967108,
+      "support": 531.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      17,
+      2,
+      7,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      55,
+      13,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      13,
+      163,
+      3,
+      0,
+      5
+    ],
+    [
+      5,
+      1,
+      5,
+      15,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      31,
+      3
+    ],
+    [
+      7,
+      3,
+      7,
+      1,
+      3,
+      162
+    ]
+  ]
+}

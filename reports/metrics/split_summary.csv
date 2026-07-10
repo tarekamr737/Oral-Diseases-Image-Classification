@@ -1,0 +1,7 @@
+class_folder,train,val,test,total
+Caries,133,28,30,191
+Calculus,314,67,68,449
+Gingivitis,865,185,186,1236
+Tooth_Discoloration,121,25,27,173
+Ulcers,170,36,37,243
+Hypodontia,850,182,183,1215

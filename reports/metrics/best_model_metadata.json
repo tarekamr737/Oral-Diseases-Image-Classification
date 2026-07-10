@@ -1,0 +1,29 @@
+{
+  "selected_model_key": "efficientnetb0_tuned",
+  "selected_model": "EfficientNetB0 tuned",
+  "selection_metric": "highest test macro F1, with accuracy as tie-breaker",
+  "selection_reason": "EfficientNetB0 tuned had the strongest macro F1 among the evaluated models while also maintaining high overall accuracy.",
+  "source_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\tuning\\efficientnetb0\\efficientnetb0_tuned_best.keras",
+  "best_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\best_model\\best_model.keras",
+  "metrics_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\tuning\\efficientnetb0_tuned_metrics.json",
+  "comparison_table_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\model_comparison.csv",
+  "per_class_table_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\per_class_metrics_comparison.csv",
+  "candidate_count": 8,
+  "metrics": {
+    "accuracy": 0.9020715355873108,
+    "macro_precision": 0.8772393036816717,
+    "macro_recall": 0.7718810836012026,
+    "macro_f1_score": 0.8076077208230567,
+    "weighted_f1_score": 0.8931507401021391,
+    "average_inference_time_ms": 16.63491996233459,
+    "model_size_mb": 26.55
+  },
+  "class_names": [
+    "Caries",
+    "Calculus",
+    "Gingivitis",
+    "Tooth Discoloration",
+    "Ulcers",
+    "Hypodontia"
+  ]
+}

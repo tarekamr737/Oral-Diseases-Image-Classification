@@ -1,0 +1,159 @@
+{
+  "model": "Custom CNN tuned",
+  "base_model": "Custom CNN",
+  "model_key": "custom_cnn_tuned",
+  "class_names": [
+    "Caries",
+    "Calculus",
+    "Gingivitis",
+    "Tooth Discoloration",
+    "Ulcers",
+    "Hypodontia"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "tuning_method": "bounded deterministic random search",
+  "selection_metric": "validation_macro_f1",
+  "best_hyperparameters": {
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "optimizer": "adam",
+    "class_weight_power": 0.0,
+    "augmentation_strength": "medium",
+    "cnn_width": 0.75,
+    "input_image_size": 224
+  },
+  "best_trial": 1,
+  "best_trial_validation_macro_f1": 0.0489795918367347,
+  "search_trials": 2,
+  "search_space_size": 1944,
+  "search_stage_sample_caps": {
+    "max_train_samples_per_class": 100,
+    "max_val_samples_per_class": 40
+  },
+  "final_training": {
+    "selected_stage": "single_stage",
+    "validation_macro_f1": 0.11363936406661712,
+    "validation_accuracy": 0.35181644558906555,
+    "validation_loss": 1.7335853576660156,
+    "epochs_trained": 3,
+    "training_time_seconds": 72.7479715999998
+  },
+  "final_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\tuning\\custom_cnn\\custom_cnn_tuned_best.keras",
+  "test_loss": 1.726863145828247,
+  "test_accuracy": 0.35216572880744934,
+  "weighted_precision": 0.34596412840940044,
+  "weighted_recall": 0.352165725047081,
+  "weighted_f1_score": 0.21788622731583712,
+  "macro_precision": 0.17035176493595383,
+  "macro_recall": 0.17375651696117056,
+  "macro_f1_score": 0.10919204434794799,
+  "inference_time_seconds": 2.8264778000011574,
+  "average_inference_time_ms": 5.322933709983348,
+  "model_size_mb": 0.713,
+  "classification_report": {
+    "Caries": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "Calculus": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 68.0
+    },
+    "Gingivitis": {
+      "precision": 0.625,
+      "recall": 0.053763440860215055,
+      "f1-score": 0.09900990099009901,
+      "support": 186.0
+    },
+    "Tooth Discoloration": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 27.0
+    },
+    "Ulcers": {
+      "precision": 0.03571428571428571,
+      "recall": 0.02702702702702703,
+      "f1-score": 0.03076923076923077,
+      "support": 37.0
+    },
+    "Hypodontia": {
+      "precision": 0.3613963039014374,
+      "recall": 0.9617486338797814,
+      "f1-score": 0.5253731343283582,
+      "support": 183.0
+    },
+    "accuracy": 0.352165725047081,
+    "macro avg": {
+      "precision": 0.17035176493595383,
+      "recall": 0.17375651696117056,
+      "f1-score": 0.10919204434794799,
+      "support": 531.0
+    },
+    "weighted avg": {
+      "precision": 0.34596412840940044,
+      "recall": 0.352165725047081,
+      "f1-score": 0.21788622731583712,
+      "support": 531.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      30
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      1,
+      63
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      19,
+      157
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      25
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      36
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      5,
+      176
+    ]
+  ]
+}

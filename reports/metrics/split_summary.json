@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "class_order": [
+    {
+      "folder": "Caries",
+      "display": "Caries"
+    },
+    {
+      "folder": "Calculus",
+      "display": "Calculus"
+    },
+    {
+      "folder": "Gingivitis",
+      "display": "Gingivitis"
+    },
+    {
+      "folder": "Tooth_Discoloration",
+      "display": "Tooth Discoloration"
+    },
+    {
+      "folder": "Ulcers",
+      "display": "Ulcers"
+    },
+    {
+      "folder": "Hypodontia",
+      "display": "Hypodontia"
+    }
+  ],
+  "splits": {
+    "Caries": {
+      "train": 133,
+      "val": 28,
+      "test": 30
+    },
+    "Calculus": {
+      "train": 314,
+      "val": 67,
+      "test": 68
+    },
+    "Gingivitis": {
+      "train": 865,
+      "val": 185,
+      "test": 186
+    },
+    "Tooth_Discoloration": {
+      "train": 121,
+      "val": 25,
+      "test": 27
+    },
+    "Ulcers": {
+      "train": 170,
+      "val": 36,
+      "test": 37
+    },
+    "Hypodontia": {
+      "train": 850,
+      "val": 182,
+      "test": 183
+    }
+  }
+}

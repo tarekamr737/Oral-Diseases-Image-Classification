@@ -1,0 +1,13 @@
+tensorflow>=2.16
+keras>=3.0
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+opencv-python>=4.9
+Pillow>=10.0
+streamlit>=1.35
+keras-tuner>=1.4
+jupyter>=1.0
+tqdm>=4.66

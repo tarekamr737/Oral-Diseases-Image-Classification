@@ -1,0 +1,281 @@
+{
+  "classes": {
+    "Caries": {
+      "image_count": 2601,
+      "extensions": {
+        ".jpeg": 2382,
+        ".jpg": 219
+      },
+      "verified_image_count": 2601,
+      "verification_mode": "all",
+      "unreadable_count": 0,
+      "unreadable_files": [],
+      "average_width": 404.43,
+      "average_height": 284.4,
+      "most_common_dimensions": {
+        "612x408": 630,
+        "275x183": 141,
+        "408x612": 94,
+        "259x194": 50,
+        "305x165": 41,
+        "612x459": 41,
+        "300x168": 39,
+        "225x225": 37,
+        "612x406": 31,
+        "612x264": 23,
+        "612x345": 23,
+        "208x120": 23,
+        "187x124": 23,
+        "255x182": 23,
+        "266x170": 23
+      },
+      "sources": [
+        {
+          "path": "Data caries/Data caries/caries orignal data set/done",
+          "exists": true,
+          "image_count": 219
+        },
+        {
+          "path": "Data caries/Data caries/caries augmented data set/preview",
+          "exists": true,
+          "image_count": 2382
+        }
+      ]
+    },
+    "Calculus": {
+      "image_count": 1296,
+      "extensions": {
+        ".jpg": 1296
+      },
+      "verified_image_count": 1296,
+      "verification_mode": "all",
+      "unreadable_count": 0,
+      "unreadable_files": [],
+      "average_width": 611.85,
+      "average_height": 380.71,
+      "most_common_dimensions": {
+        "612x408": 549,
+        "612x407": 81,
+        "612x405": 81,
+        "612x293": 45,
+        "612x390": 36,
+        "612x409": 27,
+        "612x459": 27,
+        "612x375": 27,
+        "612x355": 27,
+        "612x317": 27,
+        "612x406": 27,
+        "612x290": 18,
+        "612x195": 18,
+        "612x204": 18,
+        "612x398": 18
+      },
+      "sources": [
+        {
+          "path": "Calculus/Calculus",
+          "exists": true,
+          "image_count": 1296
+        }
+      ]
+    },
+    "Gingivitis": {
+      "image_count": 2349,
+      "extensions": {
+        ".jpg": 2349
+      },
+      "verified_image_count": 2349,
+      "verification_mode": "all",
+      "unreadable_count": 0,
+      "unreadable_files": [],
+      "average_width": 587.4,
+      "average_height": 380.1,
+      "most_common_dimensions": {
+        "612x408": 1228,
+        "612x406": 100,
+        "612x407": 99,
+        "612x405": 65,
+        "612x317": 45,
+        "612x433": 37,
+        "612x372": 35,
+        "612x323": 28,
+        "612x397": 27,
+        "612x383": 27,
+        "612x410": 27,
+        "612x318": 19,
+        "612x472": 18,
+        "612x370": 18,
+        "612x355": 18
+      },
+      "sources": [
+        {
+          "path": "Gingivitis/Gingivitis",
+          "exists": true,
+          "image_count": 2349
+        }
+      ]
+    },
+    "Tooth_Discoloration": {
+      "image_count": 2017,
+      "extensions": {
+        ".jpeg": 1834,
+        ".jpg": 183
+      },
+      "verified_image_count": 2017,
+      "verification_mode": "all",
+      "unreadable_count": 0,
+      "unreadable_files": [],
+      "average_width": 315.3,
+      "average_height": 205.44,
+      "most_common_dimensions": {
+        "275x183": 252,
+        "259x194": 98,
+        "612x408": 95,
+        "300x168": 73,
+        "225x225": 62,
+        "268x188": 57,
+        "276x183": 57,
+        "288x175": 52,
+        "274x184": 44,
+        "612x406": 36,
+        "284x178": 35,
+        "282x179": 35,
+        "265x190": 34,
+        "284x177": 32,
+        "301x167": 31
+      },
+      "sources": [
+        {
+          "path": "Tooth Discoloration/Tooth Discoloration_/tooth discoloration original dataset/tooth discoloration original dataset",
+          "exists": true,
+          "image_count": 183
+        },
+        {
+          "path": "Tooth Discoloration/Tooth Discoloration_/Tooth_discoloration_augmented_dataser/preview",
+          "exists": true,
+          "image_count": 1834
+        }
+      ]
+    },
+    "Ulcers": {
+      "image_count": 2806,
+      "extensions": {
+        ".jpeg": 2541,
+        ".jpg": 265
+      },
+      "verified_image_count": 2806,
+      "verification_mode": "all",
+      "unreadable_count": 0,
+      "unreadable_files": [],
+      "average_width": 326.8,
+      "average_height": 234.7,
+      "most_common_dimensions": {
+        "275x183": 418,
+        "612x408": 260,
+        "259x194": 183,
+        "300x168": 175,
+        "194x259": 84,
+        "276x183": 70,
+        "612x407": 70,
+        "225x225": 63,
+        "270x186": 43,
+        "289x174": 41,
+        "612x409": 35,
+        "200x252": 34,
+        "252x200": 31,
+        "256x192": 31,
+        "310x163": 31
+      },
+      "sources": [
+        {
+          "path": "Mouth Ulcer/Mouth Ulcer/ulcer original dataset/ulcer original dataset",
+          "exists": true,
+          "image_count": 265
+        },
+        {
+          "path": "Mouth Ulcer/Mouth Ulcer/Mouth_Ulcer_augmented_DataSet/preview",
+          "exists": true,
+          "image_count": 2541
+        }
+      ]
+    },
+    "Hypodontia": {
+      "image_count": 1251,
+      "extensions": {
+        ".jpg": 1251
+      },
+      "verified_image_count": 1251,
+      "verification_mode": "all",
+      "unreadable_count": 0,
+      "unreadable_files": [],
+      "average_width": 346.43,
+      "average_height": 184.62,
+      "most_common_dimensions": {
+        "612x408": 180,
+        "612x407": 18,
+        "153x55": 18,
+        "292x143": 9,
+        "171x65": 9,
+        "292x162": 9,
+        "287x62": 9,
+        "135x72": 9,
+        "283x78": 9,
+        "294x58": 9,
+        "283x132": 9,
+        "194x75": 9,
+        "209x62": 9,
+        "266x65": 9,
+        "275x129": 9
+      },
+      "sources": [
+        {
+          "path": "hypodontia/hypodontia",
+          "exists": true,
+          "image_count": 1251
+        }
+      ]
+    }
+  },
+  "annotations": {
+    "path": "Caries_Gingivitus_ToothDiscoloration_Ulcer-yolo_annotated-Dataset/Caries_Gingivitus_ToothDiscoloration_Ulcer-yolo_annotated-Dataset/Data",
+    "exists": true,
+    "format": "YOLO TXT normalized xywh",
+    "data_yaml": {
+      "nc": 1,
+      "names": [
+        "Caries",
+        "Ulcer",
+        "Tooth Discoloration",
+        "Gingivitis"
+      ]
+    },
+    "splits": {
+      "train": {
+        "label_files": 1465,
+        "image_files": 1493,
+        "labels_with_matching_image_stem": 1465,
+        "images_with_matching_label_stem": 1465,
+        "images_without_label_count": 28,
+        "box_count": 3383
+      },
+      "val": {
+        "label_files": 43,
+        "image_files": 49,
+        "labels_with_matching_image_stem": 43,
+        "images_with_matching_label_stem": 43,
+        "images_without_label_count": 6,
+        "box_count": 164
+      }
+    },
+    "class_id_counts": {
+      "0": 2086,
+      "1": 369,
+      "2": 333,
+      "3": 759
+    },
+    "bad_label_lines": [],
+    "issues": [
+      "data.yaml declares nc=1, but contains 4 class names."
+    ]
+  },
+  "issues": []
+}

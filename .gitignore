@@ -1,0 +1,59 @@
+# Python
+.venv/
+.cache/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# Local/raw datasets and large artifacts
+archive.zip
+*.zip
+Calculus/
+Data caries/
+Gingivitis/
+hypodontia/
+Mouth Ulcer/
+Tooth Discoloration/
+Caries_Gingivitus_ToothDiscoloration_Ulcer-yolo_annotated-Dataset/
+
+data/raw/**
+data/processed/**
+data/train/**
+data/val/**
+data/test/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/processed/class_names.json
+!data/train/.gitkeep
+!data/val/.gitkeep
+!data/test/.gitkeep
+
+# Model binaries can be very large.
+models/**/*.h5
+models/**/*.hdf5
+models/**/*.keras
+models/**/*.pb
+models/**/*.tflite
+models/**/saved_model*/
+!models/custom_cnn/.gitkeep
+!models/pretrained/.gitkeep
+!models/best_model/.gitkeep
+!models/best_model/best_model.keras
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,82 @@
+{
+  "tuning_method": "bounded deterministic random search",
+  "selection_metric": "validation_macro_f1",
+  "test_set_usage": "reserved for final tuned-model evaluation only",
+  "search_stage_sample_caps": {
+    "max_train_samples_per_class": 100,
+    "max_val_samples_per_class": 40
+  },
+  "models": {
+    "custom_cnn": {
+      "best_trial": 1,
+      "validation_macro_f1": 0.0489795918367347,
+      "hyperparameters": {
+        "batch_size": 16,
+        "learning_rate": 0.0003,
+        "dropout_rate": 0.5,
+        "dense_units": 128,
+        "optimizer": "adam",
+        "class_weight_power": 0.0,
+        "augmentation_strength": "medium",
+        "cnn_width": 0.75,
+        "input_image_size": 224
+      },
+      "tuned_metrics_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\tuning\\custom_cnn_tuned_metrics.json",
+      "tuned_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\tuning\\custom_cnn\\custom_cnn_tuned_best.keras"
+    },
+    "mobilenetv2": {
+      "best_trial": 2,
+      "validation_macro_f1": 0.7458685403423465,
+      "hyperparameters": {
+        "batch_size": 16,
+        "head_learning_rate": 0.001,
+        "fine_learning_rate": 3e-05,
+        "dropout_rate": 0.3,
+        "dense_units": 128,
+        "optimizer": "rmsprop",
+        "class_weight_power": 0.0,
+        "augmentation_strength": "none",
+        "fine_tune_layers": 10,
+        "input_image_size": 224
+      },
+      "tuned_metrics_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\tuning\\mobilenetv2_tuned_metrics.json",
+      "tuned_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\tuning\\mobilenetv2\\mobilenetv2_tuned_best.keras"
+    },
+    "resnet50": {
+      "best_trial": 1,
+      "validation_macro_f1": 0.6923693549400163,
+      "hyperparameters": {
+        "batch_size": 16,
+        "head_learning_rate": 0.0005,
+        "fine_learning_rate": 1e-05,
+        "dropout_rate": 0.3,
+        "dense_units": 128,
+        "optimizer": "rmsprop",
+        "class_weight_power": 0.0,
+        "augmentation_strength": "light",
+        "fine_tune_layers": 10,
+        "input_image_size": 224
+      },
+      "tuned_metrics_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\tuning\\resnet50_tuned_metrics.json",
+      "tuned_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\tuning\\resnet50\\resnet50_tuned_best.keras"
+    },
+    "efficientnetb0": {
+      "best_trial": 2,
+      "validation_macro_f1": 0.7129022143728027,
+      "hyperparameters": {
+        "batch_size": 32,
+        "head_learning_rate": 0.0005,
+        "fine_learning_rate": 1e-05,
+        "dropout_rate": 0.3,
+        "dense_units": 256,
+        "optimizer": "rmsprop",
+        "class_weight_power": 0.0,
+        "augmentation_strength": "none",
+        "fine_tune_layers": 40,
+        "input_image_size": 224
+      },
+      "tuned_metrics_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\reports\\metrics\\tuning\\efficientnetb0_tuned_metrics.json",
+      "tuned_model_path": "D:\\INSTANT TRAINING\\2nd Sprint\\1st project\\models\\tuning\\efficientnetb0\\efficientnetb0_tuned_best.keras"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "split_counts": {
+    "train": 2453,
+    "val": 523,
+    "test": 531
+  },
+  "unique_content_hashes": 3507,
+  "cross_split_duplicate_groups": 0,
+  "cross_split_duplicates": [],
+  "scope_note": "This detects byte-identical files. Known pre-generated augmentation folders are excluded by default during preparation because source image IDs are unavailable."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "folder": "Caries",
+    "display": "Caries"
+  },
+  {
+    "folder": "Calculus",
+    "display": "Calculus"
+  },
+  {
+    "folder": "Gingivitis",
+    "display": "Gingivitis"
+  },
+  {
+    "folder": "Tooth_Discoloration",
+    "display": "Tooth Discoloration"
+  },
+  {
+    "folder": "Ulcers",
+    "display": "Ulcers"
+  },
+  {
+    "folder": "Hypodontia",
+    "display": "Hypodontia"
+  }
+]
