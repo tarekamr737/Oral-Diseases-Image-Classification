@@ -116,11 +116,13 @@ oral-diseases-classification/
 
 ### 1.1 Create Repository
 
-- [ ] Create a GitHub repository named `oral-diseases-image-classification`.
+- [x] Create a GitHub repository named `oral-diseases-image-classification`.
 - [x] Add a clear `README.md`.
 - [x] Add `.gitignore`.
 - [x] Add this `TASKS.md`.
 - [x] Create the project folder structure.
+
+Repository: https://github.com/tarekamr737/Oral-Diseases-Image-Classification
 
 ### 1.2 Install required packages
 
@@ -746,10 +748,12 @@ Streamlit Community Cloud
 - [x] Make sure `requirements.txt` is complete.
 - [x] Make sure model path is correct.
 - [x] Make sure app runs locally.
-- [ ] Push all files to GitHub.
+- [x] Push all files to GitHub.
 - [ ] Deploy app.
 - [ ] Add deployed app link to `README.md`.
 - [ ] Test deployed app online.
+
+The project has been pushed to GitHub at `tarekamr737/Oral-Diseases-Image-Classification`. The Streamlit entrypoint is `app/streamlit_app.py`; Community Cloud should use the app-level dependency file at `app/requirements.txt` for a lighter deployment environment.
 
 ---
 
@@ -807,7 +811,7 @@ The report should include:
 
 The final submission should include:
 
-- [ ] GitHub repository.
+- [x] GitHub repository.
 - [x] Clean project structure.
 - [x] Organized downloaded dataset.
 - [x] Dataset preparation notebook.

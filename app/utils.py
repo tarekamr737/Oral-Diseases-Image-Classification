@@ -38,8 +38,16 @@ def load_keras_model(model_path: Path = DEFAULT_MODEL_PATH) -> Any:
             f"Model not found at {model_path}. Train/select the best model first."
         )
 
-    os.environ.setdefault("MPLCONFIGDIR", str(Path.cwd() / ".cache" / "matplotlib"))
-    os.environ.setdefault("KERAS_HOME", str(Path.cwd() / ".cache" / "keras"))
+    matplotlib_cache = Path(os.environ.setdefault(
+        "MPLCONFIGDIR",
+        str(Path.cwd() / ".cache" / "matplotlib"),
+    ))
+    keras_cache = Path(os.environ.setdefault(
+        "KERAS_HOME",
+        str(Path.cwd() / ".cache" / "keras"),
+    ))
+    matplotlib_cache.mkdir(parents=True, exist_ok=True)
+    keras_cache.mkdir(parents=True, exist_ok=True)
 
     import tensorflow as tf
     from tensorflow import keras

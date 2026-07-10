@@ -172,4 +172,26 @@ After selecting the best model in `models/best_model/best_model.keras`, run:
 
 The app is for educational and research use only. It does not provide a medical diagnosis; clinical decisions should be made by a qualified dentist or healthcare professional.
 
-The current app accepts one or more JPG/PNG uploads, displays the selected model metadata, and reports top-three class probabilities for each valid image.
+The current app accepts one or more JPG/PNG uploads, displays the selected model metadata, shows confidence bands, and reports top-three class probabilities for each valid image.
+
+## Streamlit Community Cloud Deployment
+
+Use the GitHub repository:
+
+```text
+https://github.com/tarekamr737/Oral-Diseases-Image-Classification
+```
+
+Community Cloud settings:
+
+```text
+Repository: tarekamr737/Oral-Diseases-Image-Classification
+Branch: master
+Main file path: app/streamlit_app.py
+Python version: 3.11 recommended
+Secrets: none required
+```
+
+The root `requirements.txt` supports the full training and notebook workflow. The app-level `app/requirements.txt` is intentionally smaller so Streamlit Community Cloud installs only the packages needed for inference.
+
+Deployment link: pending.
