@@ -11,6 +11,13 @@ Build, compare, and deploy image classifiers for six dental/oral conditions:
 
 This project is focused on image classification. The included bounding-box annotations are useful for inspection or optional cropping experiments, but object-detection metrics are not part of the core workflow.
 
+
+<img width="1920" height="1080" alt="Screenshot 2026-07-12 182139" src="https://github.com/user-attachments/assets/b7cc43b8-187a-4a29-8349-f6d13e31b70c" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-07-12 182206" src="https://github.com/user-attachments/assets/b039c36d-5f0b-467e-b534-8a0d3524c3a0" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-07-12 182223" src="https://github.com/user-attachments/assets/a57071b8-71e2-4752-a4ac-c89ae9ae10bb" />
+
 ## Current Dataset State
 
 The downloaded dataset is present in the workspace with inconsistent source folder names such as `Data caries`, `Mouth Ulcer`, `hypodontia`, and `Tooth Discoloration`. The preparation script stages clean class folders under `data/raw/` and creates stratified train/validation/test folders.
