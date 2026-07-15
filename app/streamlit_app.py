@@ -59,7 +59,7 @@ def apply_styles(lang: str) -> None:
     rtl_styles = ""
     if lang == "العربية":
         rtl_styles = """
-        html, body, [data-testid="stAppViewContainer"], [data-testid="stHeader"], [data-testid="stSidebar"] {
+        [data-testid="stMain"], [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
             direction: rtl;
             text-align: right;
         }
@@ -79,6 +79,9 @@ def apply_styles(lang: str) -> None:
         }
         [data-testid="stMetricValue"], [data-testid="stMetricLabel"] {
             text-align: right;
+        }
+        .metric-label, .section-kicker {
+            text-transform: none;
         }
         """
 
